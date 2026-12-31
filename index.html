@@ -2090,7 +2090,7 @@ textarea.form-input { resize: none; }
         <div class="entry-card-inner">
           <p class="eyebrow">In 60 Sekunden zum Ergebnis</p>
           <h2>Jetzt Ersparnis<br><span class="text-gradient">berechnen lassen.</span></h2>
-          <p class="desc">Geben Sie Ihre PLZ ein und unsere KI berechnet Ihr individuelles Sparpotenzial.</p>
+          <p class="desc">Geben Sie Ihre PLZ ein und unser Rechner ermittelt Ihr Sparpotenzial.</p>
           <label class="field-label">Ihre Postleitzahl<span class="req">*</span></label>
           <input type="text" inputmode="numeric" maxlength="5" placeholder="z. B. 59069" class="form-input lg" id="hero-plz" autocomplete="postal-code" onkeydown="if(event.key==='Enter')openFunnelFromHero()">
           <button type="button" class="btn-primary" onclick="openFunnelFromHero()" style="margin-top:20px;">Ersparnis berechnen →</button>
@@ -2266,7 +2266,7 @@ textarea.form-input { resize: none; }
         <div class="contact-cta">
           <p class="eyebrow" style="margin-bottom:24px;">In wenigen Minuten zum Angebot</p>
           <h2 class="heading-lg">Ihr persönliches Angebot,<br><span class="text-gradient">kostenlos und unverbindlich.</span></h2>
-          <p class="body">Unsere KI berechnet anhand Ihrer Adresse, Ihres Verbrauchs und Ihrer Pläne genau, welches System sich für Sie rechnet. Ihr persönlicher Ansprechpartner aus Hamm meldet sich innerhalb von 24 Stunden.</p>
+          <p class="body">Unser Rechner zeigt anhand Ihres Verbrauchs und Ihrer Pläne, welches System sich für Sie rechnet. Ihr persönlicher Ansprechpartner aus Hamm meldet sich innerhalb von 24 Stunden.</p>
           <div class="contact-points">
             <div class="contact-point"><span class="check-circle"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7" stroke="#50AF47" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>SHK- &amp; Elektro-Meisterbetrieb aus Hamm</span></div>
             <div class="contact-point"><span class="check-circle"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7" stroke="#50AF47" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Komplett-Schutz für PV &amp; Wärmepumpe inklusive</span></div>
@@ -2284,7 +2284,7 @@ textarea.form-input { resize: none; }
           <div class="entry-card" style="border:none;box-shadow:none;background:transparent;">
             <div class="entry-card-inner" style="padding:0;">
               <p class="eyebrow">In 60 Sekunden zum Ergebnis</p>
-              <h2>Geben Sie Ihre PLZ ein,<br><span class="text-gradient">die KI macht den Rest.</span></h2>
+              <h2>Geben Sie Ihre PLZ ein,<br><span class="text-gradient">wir rechnen den Rest.</span></h2>
               <p class="desc">Wir berechnen Ihr individuelles Sparpotenzial in unter 60 Sekunden.</p>
               <label class="field-label">PLZ<span class="req">*</span></label>
               <input type="text" inputmode="numeric" maxlength="5" placeholder="59069" class="form-input lg" id="section-plz" autocomplete="postal-code" onclick="event.stopPropagation();" onkeydown="if(event.key==='Enter'){event.stopPropagation();openFunnelFromSection();}">
@@ -2459,7 +2459,7 @@ document.querySelectorAll('input[inputmode="numeric"]').forEach(function(input) 
   var STEP_LABEL = {
     plz: 'Standort', interest: 'Ihr Thema', address: 'Adresse',
     confirm: 'Haus-Bestätigung', bill: 'Aktueller Verbrauch', heatingCost: 'Heizkosten',
-    future: 'Zukunftspläne', analysis: 'KI-Analyse', owner: 'Eigentümer', houseType: 'Gebäudetyp',
+    future: 'Zukunftspläne', analysis: 'Berechnung', owner: 'Eigentümer', houseType: 'Gebäudetyp',
     heatingType: 'Heizungs-Art', heatingAge: 'Heizungs-Alter',
     heatingLocation: 'Heizungs-Standort', timeframe: 'Zeitraum', contact: 'Kontakt'
   };
@@ -2472,7 +2472,7 @@ document.querySelectorAll('input[inputmode="numeric"]').forEach(function(input) 
     bill: { headline: 'Warum Ihr aktueller Strom-Abschlag?', text: 'Aus dem monatlichen Abschlag rechnen wir Ihren Jahresverbrauch in kWh hoch. Das ist die Basis für die Anlagen-Dimensionierung. Tipp: Wir runden bewusst, ein paar Euro Abweichung ändern das Ergebnis nicht.' },
     heatingCost: { headline: 'Warum Ihre aktuellen Heizkosten?', text: 'Die monatlichen Heizkosten zeigen uns, wie viel Sie aktuell für Gas, Öl oder eine andere Heizung ausgeben. Mit einer Wärmepumpe können diese Kosten drastisch sinken. So berechnen wir Ihre tatsächliche Gesamtersparnis – nicht nur beim Strom, sondern auch bei der Heizung.' },
     future: { headline: 'Warum interessieren uns Ihre Zukunftspläne?', text: 'Eine PV-Anlage läuft 25 bis 30 Jahre. Wenn Sie in 2 Jahren ein E-Auto planen oder noch eine Klimaanlage einbauen, muss die Anlage heute schon dafür dimensioniert sein. Nachträgliche Erweiterungen sind deutlich teurer.' },
-    analysis: { headline: 'Was passiert hier gerade?', text: 'Unser System kombiniert Ihre Adresse mit Satelliten-Dachdaten, Ihrem Verbrauch und Ihren geplanten Verbrauchern. Daraus errechnen wir die optimale Anlagengröße, Speicherkapazität und realistische Ersparnis.' },
+    analysis: { headline: 'Was passiert hier gerade?', text: 'Unser Rechner nimmt Ihren Verbrauch und Ihre geplanten Verbraucher. Daraus errechnen wir eine erste Anlagengröße, Speicherkapazität und Ersparnis. Ihr Dach prüfen wir anschließend in der persönlichen Beratung.' },
     owner: { headline: 'Warum diese Frage?', text: 'Eigentümer und Mieter haben unterschiedliche Möglichkeiten. Als Eigentümer können Sie eine eigene Anlage installieren und volle Förderungen nutzen. Als Mieter prüfen wir Mieterstrom-Modelle oder Steckersolar-Lösungen.' },
     houseType: { headline: 'Warum der Gebäudetyp?', text: 'Ein Einfamilienhaus braucht meist 8 bis 12 kWp und 8 bis 15 kWh Speicher. Mehrfamilienhäuser benötigen oft Mieterstrom-Konzepte. Gewerbe nutzt mehr Eigenverbrauch tagsüber. Der Typ beeinflusst die Planung deutlich.' },
     people: { headline: 'Warum die Personenzahl?', text: 'Plausibilitäts-Check: 4 Personen verbrauchen typischerweise 3.500 bis 4.500 kWh/Jahr. So erkennen wir, ob Ihre Angabe zum Strom-Abschlag stimmig ist und können passende Modelle empfehlen.' },
@@ -2660,12 +2660,12 @@ document.querySelectorAll('input[inputmode="numeric"]').forEach(function(input) 
     return '<div class="funnel-ai-help">' +
       '<button type="button" class="funnel-ai-help-toggle' + openClass + '" onclick="window._funnelToggleHelp()">' +
         '<span class="funnel-ai-help-dot-wrap"><span class="funnel-ai-help-dot-ping"></span><span class="funnel-ai-help-dot"></span></span>' +
-        '<span>KI-Hilfe · ' + (state.helpOpen ? 'schließen' : 'Warum fragen wir das?') + '</span>' +
+        '<span>Hilfe · ' + (state.helpOpen ? 'schließen' : 'Warum fragen wir das?') + '</span>' +
         '<span class="funnel-ai-help-arrow">▾</span>' +
       '</button>' +
       '<div class="funnel-ai-help-panel' + openClass + '"><div class="funnel-ai-help-panel-inner">' +
         '<div class="funnel-ai-help-card">' +
-          '<div class="funnel-ai-avatar">KI</div>' +
+          '<div class="funnel-ai-avatar">i</div>' +
           '<div><h4>' + esc(help.headline) + '</h4><p>' + esc(help.text) + '</p></div>' +
         '</div>' +
       '</div></div>' +
@@ -2792,7 +2792,7 @@ document.querySelectorAll('input[inputmode="numeric"]').forEach(function(input) 
     var addr = state.street + ' ' + state.houseNumber + ', ' + state.plz;
     var mapUrl = 'https://www.google.com/maps?q=' + encodeURIComponent(addr) + '&t=k&z=19&output=embed';
     var confirmedClass = state.addressConfirmed ? ' confirmed' : '';
-    return stepIntro('Ist das Ihr Haus?', 'Unsere KI analysiert auf Basis dieses Satellitenbildes Ihre Dachfläche, Ausrichtung und Einstrahlung.') +
+    return stepIntro('Ist das Ihr Haus?', 'Bitte kurz bestätigen, damit wir uns das richtige Dach ansehen.') +
       '<div class="funnel-map-wrap">' +
         '<iframe src="' + esc(mapUrl) + '" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Satellitenansicht Ihrer Adresse"></iframe>' +
         '<div class="funnel-map-badge"><span class="funnel-map-badge-dot"></span> Solar-Analyse</div>' +
@@ -2856,8 +2856,8 @@ document.querySelectorAll('input[inputmode="numeric"]').forEach(function(input) 
 
   function renderStepAnalysis() {
     if (!state.analysisDone) {
-      var phases = ['Satellitendaten werden geladen …','Dachfläche & Ausrichtung berechnet …','Ihr Stromverbrauch wird simuliert …','Optimale Anlagen- & Speichergröße ermittelt …','Einsparung & Amortisation berechnet …'];
-      var html = stepIntro('KI analysiert Ihre Daten', 'Wir berechnen gerade Ihr individuelles Angebot, einen Moment bitte.');
+      var phases = ['Ihre Angaben werden übernommen …','Ihre Zukunftspläne werden eingerechnet …','Ihr Stromverbrauch wird simuliert …','Optimale Anlagen- & Speichergröße ermittelt …','Einsparung & Amortisation berechnet …'];
+      var html = stepIntro('Ihre Angaben werden ausgewertet', 'Wir berechnen gerade Ihr individuelles Angebot, einen Moment bitte.');
       html += '<ul class="funnel-analysis-phases">';
       for (var i = 0; i < phases.length; i++) {
         var cls = i < state.analysisPhaseIdx ? 'funnel-phase done' : (i === state.analysisPhaseIdx ? 'funnel-phase current' : 'funnel-phase');
